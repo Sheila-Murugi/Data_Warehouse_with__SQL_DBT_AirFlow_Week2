@@ -58,7 +58,7 @@ The notebook `Notebooks/Untitled.ipynb` also loads the CSV into two extra tables
 
 Prerequisites: Docker with Docker Compose, and PostgreSQL.
 
-1. Copy `.env.example` to `.env` and set your own PostgreSQL settings. `.env` is ignored by git, so it is never committed. The Airflow loader (`PostgreSQL/db_util.py`) reads the `PG_*` variables, and dbt (`Dbt_workflows/profiles.yml`) and the notebooks read the `POSTGRES_*` variables. Export them in your shell before running dbt or the notebooks.
+1. Copy `.env.example` to `.env` and set your own PostgreSQL settings. `.env` is ignored by git, so it is never committed.dbt (Dbt_workflows/profiles.yml) and the notebooks read the POSTGRES_* variables. Export them in your shell before running dbt or the notebooks.
 2. From `airflow_project/`, start Airflow: `docker compose up airflow-init`, then `docker compose up -d`.
 3. Open the Airflow web page, unpause `extractor_loader_pg` and trigger it.
 4. Trigger `Traffic_dbt_dag` to build, test and document the dbt models.
