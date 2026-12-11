@@ -77,7 +77,3 @@ I wrote this as a learning exercise and I can see these problems in it:
 - **Setup is inconsistent.** Some dbt models read a table called `Vehicle_Information`, but the DAG loads `trajectories` and `vehicles`. The dbt profile name differs from the project name, and the dbt DAG expects a folder that is not in this repository. The Dockerfile pins Airflow 2.2.0 while the Compose file comments refer to 2.4.0, and the Compose volumes point at folders (`../pgsql`, `../dbt`) that do not match this repository's folder names.
 - **Credentials.** My first commits contained a local database password. I have since removed it from the code and from the git history, and moved the settings into environment variables (see `.env.example`). I would have done this from the first commit.
 - **No automated checks.** I would add a CI workflow that lints the code and runs the dbt tests.
-
-## Credits
-
-[Say who you worked with and what you adapted from the course template. The DAG files name another person, Natnael, as owner, so credit him or the template accurately here.]
