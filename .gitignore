@@ -1,0 +1,20 @@
+# secrets and local config
+.env
+*.env
+standalone_admin_password.txt
+
+# logs, caches, notebook checkpoints
+logs/
+Airflow/logs/
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# local data and build output
+temp_storage/
+target/
+dbt_packages/
+airflow.db
+airflow.cfg
+airflow-webserver.pid
